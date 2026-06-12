@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "stm32-freertos-developer": {
+      "source": "2939387245/agent-skill_stm32-freertos",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "2c19c676fabc6d5ac8eb50812246b3cd2db1c226aa2d56eaeee7664f9f966df3"
+    }
+  }
+}
